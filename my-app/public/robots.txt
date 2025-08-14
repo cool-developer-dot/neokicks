@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://premium-footwear.com/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow important pages
+Allow: /collections/
+Allow: /shop/
+Allow: /about/
+Allow: /contact-us/
+Allow: /faq/
+Allow: /terms/
+Allow: /privacy/
+
+# Crawl delay for better server performance
+Crawl-delay: 1
